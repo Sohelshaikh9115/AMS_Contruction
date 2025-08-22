@@ -1,0 +1,75 @@
+
+.carousel-item{
+    height: 600px;
+}
+.carousel-item img {
+  object-fit: cover;
+  object-position: center; /* Show top of image */
+  height: 600px; /* or your desired height */
+  width: 100%;
+}
+.carousel-caption {
+  /* background-color: rgba(0, 0, 0, 0.5); semi-transparent background */
+  padding: 20px;
+  border-radius: 8px;
+  color: #fff;
+  font-family: 'Arial', sans-serif;
+  
+  /* Center text horizontally and vertically */
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  
+  text-align: center;
+  width: 80%; /* Optional: limit caption width */
+}
+.carousel-caption h5 {
+  font-size: 3rem; /* Increased from 2rem */
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.carousel-caption p {
+  font-size: 1.5rem; /* Increased from 1.2rem */
+  line-height: 1.4;
+  margin: 0;
+}
+.navbar {
+  background-color: #2F3640; /* Dark Slate background */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar-brand, .nav-link {
+  color: #F5F6FA !important; /* Light gray text */
+  font-weight: 600;
+}
+.navbar-brand:nth-child(2) {
+  margin-left: 10px;
+}
+
+.nav-link:hover, .nav-link:focus {
+  color: #74B9FF !important; /* Soft blue hover */
+  text-decoration: none;
+}
+
+.btn-outline-light, .btn-outline-success {
+  border-color: #0984E3;
+  color: #0984E3;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-outline-light:hover, .btn-outline-success:hover {
+  background-color: #0984E3;
+  color: #ffffff;
+}
+
+.navbar-brand img {
+  height: 40px; /* Adjust height to fit navbar */
+  width: auto;
+  margin-right: 10px; /* Space between logo and text */
+  vertical-align: middle;
+}
+
+
